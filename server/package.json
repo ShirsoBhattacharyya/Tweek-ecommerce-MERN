@@ -4,7 +4,7 @@
   "description": "Server side for the Tweek ecom app",
   "main": "index.js",
   "scripts": {
-    "start": "npx tsc && node build",
+    "start": "node init && npx tsc && node build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
